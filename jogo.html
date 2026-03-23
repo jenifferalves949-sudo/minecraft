@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 onclick="alert('Hora de jogar!')">Minecraft</h1>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="personagens.html">Personagens</a>
+    <a href="jogo.html">Interativo</a>
+</nav>
+
+<div class="container">
+    <h2>Escolha sua ação:</h2>
+
+    <button onclick="acao('minerar')">Minerar ⛏️</button>
+    <button onclick="acao('construir')">Construir 🧱</button>
+    <button onclick="acao('explorar')">Explorar 🌍</button>
+
+    <p id="resultado"></p>
+</div>
+
+<footer>
+    "No Minecraft, você decide sua aventura!"
+</footer>
+
+<script>
+function acao(tipo) {
+    let mensagem = "";
+
+    if (tipo === "minerar") {
+        mensagem = "Você encontrou diamantes! 💎";
+    } else if (tipo === "construir") {
+        mensagem = "Você construiu uma casa incrível! 🏠";
+    } else {
+        mensagem = "Você descobriu um novo bioma! 🌳";
+    }
+
+    document.getElementById("resultado").innerText = mensagem;
+}
+</script>
+
+</body>
+</html>
